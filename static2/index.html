@@ -349,37 +349,24 @@
 
         <!-- SECTION: HOME -->
         <section id="home-view" class="view-section active">
-            <div class="test-disclaimer">
-                ⚠️ TEST MODE: The figures, vehicles, and statistics displayed on this page are for development and testing purposes only and do not represent real data. We use this live testing to identify and fix issues ahead of time.
-            </div>
 
             <div class="hero">
                 <div class="hero-content">
                     <h1 class="purple-text">BEAUTIFUL STRUGGLE</h1>
                     <div class="hero-subtitle">Turning Hardship Into Mobility</div>
-                    <p class="hero-desc">Reliable used cars for low-income families + neighborhood cleanup initiative. Partnered with Bellingham Technical College.</p>
-                    <div class="hero-stats">
-                        <div class="stat-box">
-                            <div class="stat-number">47</div>
-                            <div class="stat-label">Families Served</div>
-                        </div>
-                        <div class="stat-box">
-                            <div class="stat-number">52</div>
-                            <div class="stat-label">Vehicles Placed</div>
-                        </div>
-                        <div class="stat-box">
-                            <div class="stat-number">$890K</div>
-                            <div class="stat-label">Impact Value</div>
-                        </div>
+                    <p class="hero-desc">Reliable used cars for low-income families + neighborhood cleanup initiative.</p>
+                    <div style="margin-top: 30px;">
+                        <h3 class="gold-text" style="margin-bottom: 10px;">Now building our first sponsor partnerships</h3>
+                        <p style="color: #aaa; font-size: 14px; line-height: 1.6;">Founding sponsors help put our first rebuilt cars with low-income families in Whatcom County — and get named on the car and in the handoff story.</p>
                     </div>
                 </div>
             </div>
 
             <div class="features-grid">
-                <div class="feature-card green">
-                    <h3>🚗 VEHICLE HUB</h3>
-                    <p>Browse our curated inventory of reliable used vehicles priced for affordability. Every car is inspected and ready for your family.</p>
-                    <button class="btn btn-gold" onclick="switchView('hub')" style="margin-top: 20px;">VIEW INVENTORY</button>
+                <div class="feature-card green" style="text-align: center;">
+                    <h3>🚗 CAR IN THE WORKS</h3>
+                    <p>Our white Toyota Camry — donated by the foundation ourselves — is being prepared for one local family.</p>
+                    <button class="btn btn-gold" onclick="switchView('hub')" style="margin-top: 20px;">SEE THE CAMRY</button>
                 </div>
 
                 <div class="feature-card gold">
@@ -389,20 +376,35 @@
                 </div>
             </div>
 
-            <div style="background: rgba(139, 75, 168, 0.1); border: 2px solid var(--purple); border-radius: 16px; padding: 40px; margin: 50px 0; text-align: center;">
-                <h3 style="color: var(--purple); margin-bottom: 15px;">PARTNERSHIP WITH BTC</h3>
-                <p style="color: #aaa; font-size: 14px; line-height: 1.6; margin-bottom: 20px;">In partnership with Bellingham Technical College, we combine automotive expertise with community service to transform lives and neighborhoods.</p>
-                <p style="color: var(--flyer-neon-green); font-weight: 700;">📍 Bellingham, WA | 564-243-0157</p>
+            <div style="background: rgba(139, 75, 168, 0.1); border: 2px solid var(--purple); border-radius: 16px; padding: 40px; margin: 50px auto; max-width: 760px; text-align: center;">
+                <h3 style="color: var(--purple); margin-bottom: 15px;">BUILDING LOCAL PARTNERSHIPS</h3>
+                <p style="color: #aaa; font-size: 14px; line-height: 1.6; margin-bottom: 20px;">We're building partnerships with local automotive programs and businesses, including conversations with Bellingham Technical College, to combine automotive expertise with community service.</p>
+                <p style="color: var(--flyer-neon-green); font-weight: 700;">📍 Bellingham, WA | 564-243-9157</p>
+            </div>
+
+            <div style="background: rgba(255, 215, 0, 0.08); border: 2px solid var(--flyer-gold); border-radius: 16px; padding: 40px; margin: 50px auto; max-width: 760px; text-align: center;">
+                <h3 class="gold-text" style="margin-bottom: 15px;">BECOME A FOUNDING SPONSOR</h3>
+                <p style="color: #aaa; font-size: 14px; line-height: 1.6; margin-bottom: 20px;">We rebuild donated cars free for low-income families and clean up abandoned cars, junk, and blight in our neighborhoods. Founding tiers: $250 Pit Crew · $500 Wheel Sponsor · $1,000 Founding Sponsor · $2,500 one full car for one family. In-kind support — parts, tires, towing, services — counts at value.</p>
+                <p style="color: #aaa; font-size: 14px; line-height: 1.6; margin-bottom: 20px;">Our 501(c)(3) status is being completed now, so early support is in-kind or non-tax-deductible until it lands.</p>
+                <p style="color: var(--flyer-neon-green); font-weight: 700;">Cory Budde · 564-243-9157 · Beautifulstrugglefoundation@outlook.com · Bellingham, WA</p>
             </div>
         </section>
 
-        <!-- SECTION: HUB (VEHICLES) -->
+        <!-- SECTION: CAR IN THE WORKS -->
         <section id="hub-view" class="view-section">
-            <h2 class="section-title purple-text">AVAILABLE VEHICLES</h2>
-            <p class="section-subtitle">Reliable transportation for those who need it most. All vehicles inspected & ready to go.</p>
+            <h2 class="section-title purple-text" style="text-align: center;">CAR IN THE WORKS</h2>
+            <p class="section-subtitle" style="text-align: center;">One car, one family, one fresh start.</p>
 
-            <div id="vehicle-list" class="vehicle-grid">
-                <!-- Mock vehicles will load here -->
+            <div style="max-width: 760px; margin: 0 auto; text-align: center; background: rgba(139, 75, 168, 0.1); border: 2px solid var(--purple); border-radius: 16px; padding: 40px;">
+                <!-- PHOTO SLOT: drop Miester's white Toyota Camry photo here, e.g.
+                     <img src="white-toyota-camry.jpg" alt="White Toyota Camry being prepared by the Beautiful Struggle Foundation for a local family" style="width: 100%; border-radius: 12px; margin-bottom: 24px;">
+                     Replace the placeholder box below with that img tag. -->
+                <div role="img" aria-label="Photo of the white Toyota Camry coming soon" style="border: 2px dashed #666; border-radius: 12px; padding: 64px 24px; margin-bottom: 24px; color: #aaa; font-size: 15px; line-height: 1.6;">
+                    📷 Photo coming soon<br>White Toyota Camry
+                </div>
+                <h3 class="gold-text" style="margin-bottom: 15px;">WHITE TOYOTA CAMRY</h3>
+                <p style="color: #aaa; font-size: 15px; line-height: 1.7; margin-bottom: 16px;">This white Toyota Camry was donated by the Beautiful Struggle Foundation ourselves, and it is now in the works — being inspected, repaired, and prepared for one low-income family in our community.</p>
+                <p style="color: #aaa; font-size: 15px; line-height: 1.7;">When it is ready, it goes to that family free: reliable transportation to work, to school, and to the appointments that keep a household moving. Founding sponsors who help finish this car will be named on the car and in the handoff story.</p>
             </div>
 
             <button class="btn btn-gold" onclick="openModal('donate-modal')" style="margin-top: 40px; max-width: 300px; margin-left: auto; margin-right: auto;">HAVE A VEHICLE TO DONATE?</button>
@@ -422,10 +424,15 @@
 
     </div>
 
+    <footer style="width: 100%; max-width: 760px; margin: 0 auto; text-align: center; padding: 30px 5% 110px; color: #888; font-size: 14px; line-height: 1.6;">
+        <p style="color: var(--flyer-neon-green); font-weight: 700;">Cory Budde · 564-243-9157 · Beautifulstrugglefoundation@outlook.com · Bellingham, WA</p>
+        <p>Beautiful Struggle Foundation — turning hardship into mobility.</p>
+    </footer>
+
     <!-- STICKY TAB NAVIGATION -->
     <div class="tabs" style="left: 50%; transform: translateX(-50%);">
         <div id="tab-home" class="tab-item active" onclick="switchView('home')">HOME</div>
-        <div id="tab-hub" class="tab-item" onclick="switchView('hub')">VEHICLES</div>
+        <div id="tab-hub" class="tab-item" onclick="switchView('hub')">CAMRY</div>
         <div id="tab-voices" class="tab-item" onclick="switchView('voices')">STORIES</div>
     </div>
 
@@ -464,20 +471,9 @@
     </div>
 
     <script>
-        // Mock Vehicle Data - REALISTIC USED CARS (2014-2017)
-        const mockVehicles = [
-            { id: 1, year: 2016, make: 'Honda', model: 'Civic', condition: 'Very Good', blueBookValue: 9200, foundationPrice: 5800, monthlyPayment: 169, mileage: 89000, imageUrl: 'https://images.unsplash.com/photo-1552519507-da3effff991d?w=400' },
-            { id: 2, year: 2015, make: 'Toyota', model: 'Corolla', condition: 'Excellent', blueBookValue: 9800, foundationPrice: 6200, monthlyPayment: 185, mileage: 76000, imageUrl: 'https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=400' },
-            { id: 3, year: 2014, make: 'Hyundai', model: 'Elantra', condition: 'Good', blueBookValue: 7500, foundationPrice: 4800, monthlyPayment: 145, mileage: 95000, imageUrl: 'https://images.unsplash.com/photo-1549399542-7e3f8b83ad38?w=400' },
-            { id: 4, year: 2016, make: 'Mazda', model: '3', condition: 'Very Good', blueBookValue: 9500, foundationPrice: 6000, monthlyPayment: 175, mileage: 82000, imageUrl: 'https://images.unsplash.com/photo-1581384694112-2b91dc822cf7?w=400' },
-            { id: 5, year: 2015, make: 'Kia', model: 'Forte', condition: 'Good', blueBookValue: 8200, foundationPrice: 5200, monthlyPayment: 155, mileage: 91000, imageUrl: 'https://images.unsplash.com/photo-1605559424843-9e4c3ca4b467?w=400' },
-            { id: 6, year: 2017, make: 'Nissan', model: 'Sentra', condition: 'Excellent', blueBookValue: 10200, foundationPrice: 6500, monthlyPayment: 195, mileage: 68000, imageUrl: 'https://images.unsplash.com/photo-1493038794239-056cf96742d5?w=400' },
-        ];
-
         // Mock Sparks Data
         const mockSparks = [
             { id: 1, author_name: 'Maria C.', content: 'This program changed my life. I got a reliable car and now I can drive my kids to school safely. Thank you BSF!', created_at: '2024-01-15' },
-            { id: 2, author_name: 'David T.', content: 'From the team at BTC - proud to support this mission. Every vehicle makes a real difference in our community.', created_at: '2024-01-10' },
             { id: 3, author_name: 'Anonymous', content: 'After 6 months of using my foundation car, I got a promotion at work. Couldn\'t have done it without reliable transportation.', created_at: '2024-01-08' },
             { id: 4, author_name: 'James L.', content: 'The staff was so helpful and patient. They explained everything and made the process smooth. Highly recommend!', created_at: '2024-01-05' }
         ];
@@ -499,7 +495,6 @@
             document.querySelectorAll('.view-section').forEach(s => s.classList.remove('active'));
             document.getElementById(viewName + '-view').classList.add('active');
             window.scrollTo(0, 0);
-            if(viewName === 'hub') loadVehicles();
             if(viewName === 'voices') loadSparks();
         }
 
@@ -536,36 +531,6 @@
                 closeModal('spark-modal');
                 alert('Thank you for sharing your spark! ✨');
             }, 1000);
-        }
-
-        // --- VEHICLES ---
-        async function loadVehicles() {
-            const list = document.getElementById('vehicle-list');
-            const data = mockVehicles;
-            if (data && data.length > 0) {
-                list.innerHTML = '';
-                data.forEach(v => {
-                    const card = document.createElement('div');
-                    card.className = 'vehicle-card';
-                    card.innerHTML = `
-                        <div style="position: relative;">
-                            <img class="vehicle-img" src="${v.imageUrl}" alt="${escapeHtml(v.year)} ${escapeHtml(v.make)} ${escapeHtml(v.model)}" onerror="this.src='https://via.placeholder.com/400x240?text=Vehicle+Image'">
-                            <span class="vehicle-badge">AVAILABLE</span>
-                        </div>
-                        <div class="vehicle-info">
-                            <div class="vehicle-title">${escapeHtml(v.year)} ${escapeHtml(v.make)} ${escapeHtml(v.model)}</div>
-                            <div class="vehicle-condition">✓ ${escapeHtml(v.condition)} Condition</div>
-                            <div class="mileage">${v.mileage.toLocaleString()} miles</div>
-                            <div class="vehicle-price-row" style="margin-top: 10px;">
-                                <div><span class="val-text">$${v.blueBookValue}</span></div>
-                                <div class="price-tag">$${v.foundationPrice}</div>
-                            </div>
-                            <div class="monthly-text">from $${v.monthlyPayment}/mo</div>
-                        </div>
-                    `;
-                    list.appendChild(card);
-                });
-            }
         }
 
         // --- AUTH & MISC ---
